@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cologne–Liège</title>
+    <link rel="stylesheet" href="./src/css/styles.css" />
+  </head>
+  <body>
+    <div class="deck-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Présentation</p>
+          <h1>Cologne–Liège</h1>
+        </div>
+        <div class="controls" aria-label="Navigation des diapositives">
+          <button id="prevBtn" type="button">Précédent</button>
+          <span id="slideCounter">1 / 1</span>
+          <button id="nextBtn" type="button">Suivant</button>
+        </div>
+      </header>
+
+      <main class="deck-stage">
+        <section id="slideRoot" class="slide-card" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <template id="slideTemplate">
+      <article class="slide">
+        <div class="slide-copy">
+          <p class="slide-kicker"></p>
+          <h2 class="slide-title"></h2>
+          <p class="slide-lead"></p>
+          <div class="slide-body"></div>
+        </div>
+        <div class="slide-media">
+          <div class="media-frame">
+            <img class="slide-image" alt="" />
+            <div class="media-placeholder">
+              <span>Image à venir</span>
+            </div>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script type="module" src="./src/js/main.js"></script>
+  </body>
+</html>

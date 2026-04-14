@@ -1,0 +1,170 @@
+{
+  "deck": {
+    "id": "cologne-liege",
+    "locale": "fr",
+    "title": "Cologne-Liege",
+    "slides": [
+      {
+        "id": "ouverture",
+        "kicker": "",
+        "title": "Helma et Marcus font un sortie",
+        "lead": "",
+        "body": [],
+        "image": "",
+        "layout": "duo_intro",
+        "closing_line": "Bonjour à toutes et à tous",
+        "characters": {
+          "left": {
+            "image": "./assets/images/portraits/helma_hi_rechts.png",
+            "alt": "Helma"
+          },
+          "right": {
+            "image": "./assets/images/portraits/marcus_hi_eins.png",
+            "alt": "Marcus"
+          }
+        }
+      },
+      {
+        "id": "itineraire",
+        "kicker": "",
+        "title": "Trajet vers Liege",
+        "lead": "",
+        "body": [],
+        "image": "./assets/images/maps/karte_koeln_luettich.png",
+        "layout": "map_drive",
+        "closing_line": "Le week-end dernier, nous sommes allés à Liège en voiture.",
+        "overlay": {
+          "image": "./assets/images/maps/blaues_auto_illustration.png",
+          "alt": "Voiture bleue"
+        }
+      },
+      {
+        "id": "personnages",
+        "kicker": "",
+        "title": "Marcus etait un peu perdu",
+        "lead": "",
+        "body": [
+          "Liège est située en Wallonie et les habitants parlent français.",
+          "Marcus n’a rien compris quand ils sont arrivés à l’hôtel."
+        ],
+        "image": "./assets/images/portraits/verwirrung_im_orange_roten_jackett.png",
+        "layout": "confused_portrait",
+        "overlay": {
+          "marks": ["?", "?", "?"]
+        }
+      },
+      {
+        "id": "atmosphere",
+        "kicker": "",
+        "title": "Une piscine insolite et une idée à méditer",
+        "lead": "",
+        "body": [
+          "Après le check-in, ils explorent la cité.",
+          "Ils trouvent une librairie exceptionnelle et visitent La Cité Miroir, une ancienne piscine transformée en musée."
+        ],
+        "image": "",
+        "layout": "sequence_gallery",
+        "sequence": [
+          {
+            "image": "./assets/images/scenes/livre_aux_tresores.webp",
+            "alt": "Librairie Livre aux Tresors"
+          },
+          {
+            "image": "./assets/images/scenes/la_cite_miroir.jpeg",
+            "alt": "La Cite Miroir"
+          }
+        ]
+      },
+      {
+        "id": "cloture",
+        "kicker": "",
+        "title": "Un délice pour le corps et l'âme",
+        "lead": "",
+        "body": [
+          "Après la découverte de la ville, ils terminent la journée dans une petite brasserie avec un très bon dîner et d’excellentes bières belges."
+        ],
+        "image": "",
+        "layout": "sequence_gallery",
+        "sequence": [
+          {
+            "image": "./assets/images/scenes/chez_natalie.webp",
+            "alt": "Chez Natalie"
+          },
+          {
+            "image": "./assets/images/scenes/kleines_bier.jpeg",
+            "alt": "Une biere belge",
+            "characters": {
+              "left": {
+                "image": "./assets/images/portraits/helma_daumen_hoch.png",
+                "alt": "Helma"
+              },
+              "right": {
+                "image": "./assets/images/portraits/marcus_daumen_hoch.png",
+                "alt": "Marcus"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "cleopatre_superstar",
+        "kicker": "",
+        "title": "Cléopâtre Superstar",
+        "lead": "",
+        "body": [
+          "Le samedi, nous avons visité l’exposition Cléopâtre Superstar dans l’Espace muséal de Liège-Guillemins.",
+          "En chemin, nous avons retrouvé beaucoup de thèmes de notre cahier d’exercices.",
+          "L’exposition est magnifique. Nous avons beaucoup appris sur Cléopâtre, sur son époque et sur l’évolution de son image à travers le temps.",
+          "À la fin de la visite, nous avons pris une navette fluviale pour aller au centre-ville.",
+          "Nous avons terminé la journée avec un autre délicieux dîner et une bière Smash."
+        ],
+        "image": "",
+        "layout": "stacked_collage",
+        "sequence": [
+          {
+            "image": "./assets/images/scenes/a_lourer.jpeg",
+            "alt": "Themes du cahier"
+          },
+          {
+            "image": "./assets/images/scenes/grammair.jpeg",
+            "alt": "Cahier d exercices"
+          },
+          {
+            "image": "./assets/images/portraits/cleopatre.jpeg",
+            "alt": "Cleopatre"
+          },
+          {
+            "image": "./assets/images/scenes/rosetta_stone.jpeg",
+            "alt": "Rosetta Stone"
+          },
+          {
+            "image": "./assets/images/portraits/cleopatre_deux.jpeg",
+            "alt": "Cleopatre deux"
+          },
+          {
+            "image": "./assets/images/scenes/petit_bateau.jpeg",
+            "alt": "Navette fluviale"
+          },
+          {
+            "image": "./assets/images/scenes/laine.jpeg",
+            "alt": "Diner"
+          },
+          {
+            "image": "./assets/images/portraits/smash_bier.jpeg",
+            "alt": "Biere Smash"
+          }
+        ]
+      },
+      {
+        "id": "au_revoir",
+        "kicker": "",
+        "title": "",
+        "lead": "",
+        "body": [],
+        "image": "./assets/images/scenes/a_bientot.jpeg",
+        "layout": "farewell_hero",
+        "closing_line": "Le dimanche, notre séjour à Liège est terminé et nous disons : « Au revoir et à bientôt à Liège ! »"
+      }
+    ]
+  }
+}
